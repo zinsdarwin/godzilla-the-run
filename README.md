@@ -51,6 +51,18 @@ Already in a save? Change the Godzilla tab for it under Continue, Settings, Sand
 
 **King Ghidorah:** the same Godzilla tab has a **King Ghidorah** section with the same four choices (Off by default). Switch on Godzilla, King Ghidorah or both. If they end up in the same town, stay well clear. When thunder rolls out of a clear sky, get out of town. In a save already started, change them under Continue, Settings, Sandbox Options, or with `kaiju ghidorah <off|bloodmoon|weekly|every N [range]|warning M|status>`.
 
+## Godzilla research
+
+In The Run and in Godzilla Anywhere, the Bureau's scientists left their work behind. **Godzilla Research Notes** turn up in book loot; read them like magazines and they fill a new **Godzilla Research** line in the skill book:
+
+- **10 notes**: the **Godzilla Research Bench** (built at a workbench) and, at it, the **Atomic Breath Ray**, a weapon that fires his breath, and its **Atomic Charges**.
+- **30 notes**: the **Atomic Breath Ray Mk II** and **Burning Charges**, a wider beam with a bigger blast.
+- **50, 70 and 100 notes**: the Bureau's machines, a **Mechagodzilla** in three sizes (small, medium and full size). New in this version; the medium and full-size ones are lightly tested so far.
+
+Charges are made at the bench from **G-Cell Samples**, which the glowing dead leave behind (they stack to 50). Everything the ray hits blows apart and nothing alive close to the hit survives, so keep your distance.
+
+Mechagodzilla is placed like a vehicle and runs on G-Cell Samples from your pack instead of gas. W/A/S/D to drive, left mouse button to breathe (charges from your pack), hold the right mouse button to aim, Q for a tail whip. The bigger ones crush what's underfoot; the full-size one walks, and you ride in its head (V switches the view). Place them on open ground.
+
 ## Multiplayer
 
 The host (or the dedicated server) runs Godzilla and the run; everyone else sees him, the breath, the clouds and the fallout on their own screen.
@@ -80,7 +92,7 @@ Everyday:
 - `kaiju hatches`: if you updated mid-game, turns the vault hatches of an army post you're standing in to open against the wall.
 - `kaiju style classic`: an alternative look for his attacks.
 
-Testing and cheats (spoilers): `kaiju attack`, `kaiju anywhere now`, `kaiju ghidorah now`, `kaiju ghidorah bolt`, `kaiju ghidorah lift`, `kaiju ghidorah roar`, `kaiju fight`, `kaiju give`, `kaiju gcell`, `kaiju test`, `kaiju breath`, `kaiju roar`, `kaiju radiation off`, `kaiju run reset`. See `kaiju help` for what they do.
+Testing and cheats (spoilers): `kaiju notes`, `kaiju mecha`, `kaiju attack`, `kaiju anywhere now`, `kaiju ghidorah now`, `kaiju ghidorah bolt`, `kaiju ghidorah lift`, `kaiju ghidorah roar`, `kaiju fight`, `kaiju give`, `kaiju gcell`, `kaiju test`, `kaiju breath`, `kaiju roar`, `kaiju radiation off`, `kaiju run reset`. See `kaiju help` for what they do.
 
 ## Known limits
 
@@ -95,5 +107,9 @@ Testing and cheats (spoilers): `kaiju attack`, `kaiju anywhere now`, `kaiju ghid
 Inspired by Glock9's Ramblin Man (https://www.youtube.com/playlist?list=PLc594J9-WhOzu-wr3p_PN9qW_5mVovAzo) and Guns, Nerds, and Steel's The Road (https://www.youtube.com/playlist?list=PLWh-qD3Q6cxk) series.
 
 King Ghidorah model: "JJJ's 1972 King Ghidorah" by JJJ (sculpt and textures) and MMDCharizard (rigging), CC BY 4.0, https://sketchfab.com/3d-models/ff55e5dbc0af4f128d20b42ab4a432a2 (posed, re-bound, animated and converted for the game).
+
+Mechagodzilla model: "MechaGodzilla 2021" by Pumpkin (sketchfab.com/savounited), CC BY 4.0, https://sketchfab.com/3d-models/9180a3cff6b04cf4ac91040ea4d35fa3 (rigged by MMDCharizard; posed, animated and converted for the game; its item icons are renders of it).
+
+Godzilla model: "Godzilla minus one Rigged" by The Yakult man, CC BY 4.0, https://sketchfab.com/3d-models/godzilla-minus-one-rigged-a033cff17082479a921d84aa6e5e9d9c (animated and converted for the game; the Research Notes icon is a render of its head).
 
 See CREDITS.txt. This is a free, unofficial, non-commercial fan mod. Godzilla and King Ghidorah are trademarks of Toho Co., Ltd.; this mod is not affiliated with or endorsed by Toho. The mod's code is MIT licensed (LICENSE).

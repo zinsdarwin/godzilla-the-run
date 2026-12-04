@@ -6,7 +6,8 @@ Godzilla model
   "Godzilla minus one Rigged" by The Yakult man on Sketchfab
   https://sketchfab.com/3d-models/godzilla-minus-one-rigged-a033cff17082479a921d84aa6e5e9d9c
   Licensed under Creative Commons Attribution 4.0 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
-  Changes: animated and converted into a Unity asset bundle for use in the game.
+  Changes: animated and converted into a Unity asset bundle for use in the game; the Godzilla Research Notes icon is a
+  render of its head.
 
 King Ghidorah model
   "JJJ's 1972 King Ghidorah" by JJJ (sculpt and textures) and MMDCharizard (rigging) on Sketchfab
@@ -14,6 +15,13 @@ King Ghidorah model
   Licensed under Creative Commons Attribution 4.0 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
   Changes: posed (tails lifted, wings folded), re-bound to that standing pose, animated (walk, fly,
   roar, idle) and converted into a Unity asset bundle for use in the game.
+
+Mechagodzilla model
+  "MechaGodzilla 2021" by Pumpkin (sketchfab.com/savounited) on Sketchfab, from PUBG Mobile, rigged by MMDCharizard
+  https://sketchfab.com/3d-models/9180a3cff6b04cf4ac91040ea4d35fa3
+  Licensed under Creative Commons Attribution 4.0 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+  Changes: posed, animated (walk, idle), given a blue glow and converted into a Unity asset bundle for use in the game;
+  the Mechagodzilla item icons are renders of it.
 
 Sounds
   Their roars, the lightning and the footsteps are the game's own sounds (7 Days to Die by The Fun Pimps), pitched and layered.
@@ -23,6 +31,6 @@ Code, world and buildings
 
 DISCLAIMER
 
-This is a free, unofficial, non-commercial fan mod. Godzilla, King Ghidorah and related characters, names and
+This is a free, unofficial, non-commercial fan mod. Godzilla, King Ghidorah, Mechagodzilla and related characters, names and
 designs are trademarks and copyrights of Toho Co., Ltd. This mod is not affiliated with, endorsed
 by or sponsored by Toho Co., Ltd. or The Fun Pimps. 7 Days to Die is a trademark of The Fun Pimps Entertainment LLC.
