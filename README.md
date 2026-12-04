@@ -4,10 +4,9 @@
 
 Godzilla has come ashore. You can't fight him. You run.
 
-Two ways to play:
-
-- **The Run**, on the Godzilla world that comes with the mod: a survival run, alone or together, across a custom world of five biome strips stacked north to south (pine forest, burnt forest, desert, snow, wasteland), joined by one road and one mountain pass between each strip. Radiation spreads behind you between blood moons, the dead it touches get back up, and every blood moon you need to be somewhere high and safe. Along the way, traders know where the army left its gear.
-- **Godzilla Anywhere**, on any other map (Navezgane, a pregen or a random world): switch him on in the game's Sandbox Options and he comes for the town you're in or nearest to, after each blood moon or every few days. More below.
+- **Godzilla on any map** (Navezgane, a pregen or a random world): after every blood moon he comes for the town you're in or nearest to, and levels it. On by default; the Sandbox Options' **Godzilla** tab sets how often, or switches him off. King Ghidorah can come too.
+- **Godzilla research**: the Bureau's notes, scattered in the loot, teach you to work with his cells, from a ray that fires his breath to the Bureau's own Mechagodzilla.
+- **The Run**, an optional mode on the Godzilla world that comes with the mod: a survival run, alone or together, across a custom world of five biome strips stacked north to south (pine forest, burnt forest, desert, snow, wasteland), joined by one road and one mountain pass between each strip. Radiation spreads behind you between blood moons, the dead it touches get back up, and every blood moon you need to be somewhere high and safe.
 
 ## Requirements
 
@@ -23,22 +22,11 @@ Two ways to play:
 
 The Godzilla world is inside the mod (`KaijuMod\Worlds\Godzilla`); the game finds it there, so there's nothing to copy into GeneratedWorlds.
 
-## The Run
+## Godzilla on any map (Godzilla Anywhere)
 
-1. New Game, mode Survival (or host it for friends, or run it on a dedicated server).
-2. World: **Godzilla**.
-3. Any game name and difficulty you like. Any blood moon frequency works; the run is paced on it, one biome per blood moon.
-4. Start, and read your note.
-
-Follow the order from the Disaster Response Bureau in your starting note. It tells you everything you need to know to begin.
-
-Tips: keep moving east at first, and keep an eye on the western sky. The army posts on the mountain shelves above the big cities make good places to sit out a blood moon, and their towers are built to be fortified. The further you go, the bigger they get, and the later ones go a long way underground. Ask the trader in each big city about the post above it: the army left something at the top of its tower that helps against his radiation.
-
-## Godzilla Anywhere
-
-1. New Game on any world other than Godzilla.
-2. Open the Sandbox Options and the **Godzilla** tab:
-   - **Godzilla Anywhere**: Off (the default), After Blood Moon (the morning after each horde) or Every Few Days.
+1. New Game on any world other than Godzilla. He is on by default: he comes the morning after each blood moon horde.
+2. To change that, open the Sandbox Options and the **Godzilla** tab:
+   - **Godzilla Anywhere**: After Blood Moon (the default), Every Few Days, or Off.
    - **Godzilla Frequency** and **Godzilla Range**: with Every Few Days, how many days between his visits, plus up to this many more at random (like the blood moon range).
    - **Godzilla Warning**: how long before he comes the ground starts to tremble.
 3. Start. When the ground trembles, get out of town.
@@ -49,7 +37,9 @@ He comes from the nearest sea or lake if there is one, else overland, levels the
 
 Already in a save? Change the Godzilla tab for it under Continue, Settings, Sandbox Options, or use `kaiju anywhere <off|bloodmoon|weekly|every N [range]|warning M|status>` in the console.
 
-**King Ghidorah:** the same Godzilla tab has a **King Ghidorah** section with the same four choices (Off by default). Switch on Godzilla, King Ghidorah or both. If they end up in the same town, stay well clear. When thunder rolls out of a clear sky, get out of town. In a save already started, change them under Continue, Settings, Sandbox Options, or with `kaiju ghidorah <off|bloodmoon|weekly|every N [range]|warning M|status>`.
+**King Ghidorah:** the same Godzilla tab has a **King Ghidorah** section with the same four choices (Off by default: switch him on there). Switch on Godzilla, King Ghidorah or both. If they end up in the same town, stay well clear. When thunder rolls out of a clear sky, get out of town. In a save already started, change them under Continue, Settings, Sandbox Options, or with `kaiju ghidorah <off|bloodmoon|weekly|every N [range]|warning M|status>`.
+
+Saves started before 0.45.0 keep what they had: if Godzilla was off in one, he stays off until you switch him on.
 
 ## Godzilla research
 
@@ -57,11 +47,25 @@ In The Run and in Godzilla Anywhere, the Bureau's scientists left their work beh
 
 - **10 notes**: the **Godzilla Research Bench** (built at a workbench) and, at it, the **Atomic Breath Ray**, a weapon that fires his breath, and its **Atomic Charges**.
 - **30 notes**: the **Atomic Breath Ray Mk II** and **Burning Charges**, a wider beam with a bigger blast.
-- **50, 70 and 100 notes**: the Bureau's machines, a **Mechagodzilla** in three sizes (small, medium and full size). New in this version; the medium and full-size ones are lightly tested so far.
+- **50, 70 and 100 notes**: the Bureau's machines, a **Mechagodzilla** in three sizes (small, medium and full size). The medium and full-size ones are new and lightly tested so far.
 
 Charges are made at the bench from **G-Cell Samples**, which the glowing dead leave behind (they stack to 50). Everything the ray hits blows apart and nothing alive close to the hit survives, so keep your distance.
 
 Mechagodzilla is placed like a vehicle and runs on G-Cell Samples from your pack instead of gas. W/A/S/D to drive, left mouse button to breathe (charges from your pack), hold the right mouse button to aim, Q for a tail whip. The bigger ones crush what's underfoot; the full-size one walks, and you ride in its head (V switches the view). Place them on open ground.
+
+## The Run (optional mode)
+
+The Run is its own world and its own rules: Godzilla Anywhere doesn't run there.
+
+
+1. New Game, mode Survival (or host it for friends, or run it on a dedicated server).
+2. World: **Godzilla**.
+3. Any game name and difficulty you like. Any blood moon frequency works; the run is paced on it, one biome per blood moon.
+4. Start, and read your note.
+
+Follow the order from the Disaster Response Bureau in your starting note. It tells you everything you need to know to begin.
+
+Tips: keep moving east at first, and keep an eye on the western sky. The army posts on the mountain shelves above the big cities make good places to sit out a blood moon, and their towers are built to be fortified. The further you go, the bigger they get, and the later ones go a long way underground. Ask the trader in each big city about the post above it: the army left something at the top of its tower that helps against his radiation.
 
 ## Multiplayer
 
@@ -72,7 +76,7 @@ The host (or the dedicated server) runs Godzilla and the run; everyone else sees
 - Trader jobs, parts, G-scales and weapons are per player, like the game's own items and quests. Anyone can fire a weapon; everyone sees it.
 - Godzilla Anywhere: each warning picks one of you at random, and he comes for the town nearest them. Everyone gets the warning.
 - The `kaiju` console commands are for admins. Those about your own game (`scales`, `parts`, `perf`, `gcell skins`...) run on your own game.
-- Dedicated server: set Godzilla Anywhere with `kaiju anywhere ...` in the server console or telnet, or with `KaijuModnywhere.xml` (`default="bloodmoon"` or `"every"`). The Run needs the server's world set to Godzilla.
+- Dedicated server: set Godzilla Anywhere with `kaiju anywhere ...` in the server console or telnet, or with `KaijuMod/anywhere.xml` for new saves (`default="bloodmoon"`, the default, `"every"` or `"off"`). The Run needs the server's world set to Godzilla.
 - Known gap: you won't see a G-cell zombie's spit aimed at another player.
 
 ## Console commands
