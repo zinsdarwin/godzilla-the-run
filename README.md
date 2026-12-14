@@ -8,6 +8,8 @@ Godzilla has come ashore. You can't fight him. You run.
 - **Godzilla research**: the Bureau's notes, scattered in the loot, teach you to work with his cells, from a ray that fires his breath to the Bureau's own Mechagodzilla.
 - **The Run**, an optional mode on the Godzilla world that comes with the mod: a survival run, alone or together, across a custom world of five biome strips stacked north to south (pine forest, burnt forest, desert, snow, wasteland), joined by one road and one mountain pass between each strip. Radiation spreads behind you between blood moons, the dead it touches get back up, and every blood moon you need to be somewhere high and safe.
 
+**Watch it played:** Darwin's playthrough of The Run on YouTube, [Godzilla: The Run Playthrough](https://www.youtube.com/playlist?list=PLemUCRsiRwSw).
+
 ## Requirements
 
 - 7 Days to Die **V3.4** (built and tested on V3.4.0 b10), PC.
@@ -43,7 +45,7 @@ Saves started before 0.45.0 keep what they had: if Godzilla was off in one, he s
 
 ## Godzilla research
 
-In The Run and in Godzilla Anywhere, the Bureau's scientists left their work behind. **Godzilla Research Notes** turn up in book loot; read them like magazines and they fill a new **Godzilla Research** line in the skill book:
+In The Run and in Godzilla Anywhere, the Bureau's scientists left their work behind. **Godzilla Research Notes** turn up in book loot, and every army post keeps 20 in its filing cabinets (on a map without posts, the military site a G-scale job sends you to); read them like magazines and they fill a new **Godzilla Research** line in the skill book:
 
 - **10 notes**: the **Godzilla Research Bench** (built at a workbench) and, at it, the **Atomic Breath Ray**, a weapon that fires his breath, and its **Atomic Charges**.
 - **30 notes**: the **Atomic Breath Ray Mk II** and **Burning Charges**, a wider beam with a bigger blast.
@@ -65,7 +67,7 @@ The Run is its own world and its own rules: Godzilla Anywhere doesn't run there.
 
 Follow the order from the Disaster Response Bureau in your starting note. It tells you everything you need to know to begin.
 
-Tips: keep moving east at first, and keep an eye on the western sky. The army posts on the mountain shelves above the big cities make good places to sit out a blood moon, and their towers are built to be fortified. The further you go, the bigger they get, and the later ones go a long way underground. Ask the trader in each big city about the post above it: the army left something at the top of its tower that helps against his radiation.
+Tips: keep moving east at first, and keep an eye on the western sky. The army posts on the mountain shelves above the big cities make good places to sit out a blood moon, and their towers are built to be fortified. The further you go, the bigger they get, and the later ones go a long way underground. Ask the trader in each big city about the post above it: the army left something at the top of its tower that helps against his radiation. Each post also keeps a store of cotton and super corn, both hard to find further along the road.
 
 ## Multiplayer
 

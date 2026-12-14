@@ -23,6 +23,12 @@ Mechagodzilla model
   Changes: posed, animated (walk, idle), given a blue glow and converted into a Unity asset bundle for use in the game;
   the Mechagodzilla item icons are renders of it.
 
+Research bench textures (all CC0, public domain)
+  "Metal 009" (steel) from ambientCG: https://ambientcg.com/view?id=Metal009
+  "Rubber 004" (the bench mat) from ambientCG: https://ambientcg.com/view?id=Rubber004
+  "Blue Metal Plate" (the painted frame, faded to grey) from Poly Haven: https://polyhaven.com/a/blue_metal_plate
+  Licensed CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/ (no attribution required; credited with thanks).
+
 Sounds
   Their roars, the lightning and the footsteps are the game's own sounds (7 Days to Die by The Fun Pimps), pitched and layered.
 
