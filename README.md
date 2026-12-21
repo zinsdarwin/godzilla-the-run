@@ -8,6 +8,8 @@ Godzilla has come ashore. You can't fight him. You run.
 - **Godzilla research**: the Bureau's notes, scattered in the loot, teach you to work with his cells, from a ray that fires his breath to the Bureau's own Mechagodzilla.
 - **The Run**, an optional mode on the Godzilla world that comes with the mod: a survival run, alone or together, across a custom world of five biome strips stacked north to south (pine forest, burnt forest, desert, snow, wasteland), joined by one road and one mountain pass between each strip. Radiation spreads behind you between blood moons, the dead it touches get back up, and every blood moon you need to be somewhere high and safe.
 
+**Watch it played:** [Godzilla: The Run Playthrough](https://www.youtube.com/playlist?list=PLemUCRsiRwSw) on YouTube. **Jet Jaguar in action:** [his schematic, deployment and a zombie fight](https://www.youtube.com/watch?v=XYKNpOcrlVE), and [Jet Jaguar and Godzilla vs King Ghidorah](https://www.youtube.com/watch?v=EXrqbuznt34).
+
 ## Requirements
 
 - 7 Days to Die **V3.5** (built and tested on V3.5.0 b16), PC.
