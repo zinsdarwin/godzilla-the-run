@@ -7,6 +7,7 @@ Godzilla has come ashore. You can't fight him. You run.
 - **Kaiju on any map** (Navezgane, a pregen or a random world): after every blood moon King Ghidorah comes for the town you're in or nearest to. Godzilla doesn't attack towns any more (unless you switch that on): he's summoned, by Jet Jaguar or the Bureau's amplifier, and he and Ghidorah fight. The Sandbox Options' **Godzilla** tab sets how often, or switches them off.
 - **Godzilla research**: the Bureau's notes, scattered in the loot, teach you to work with his cells, from a ray that fires his breath to the Bureau's own Mechagodzilla.
 - **The Run**, an optional mode on the Godzilla world that comes with the mod: a survival run, alone or together, across a custom world of five biome strips stacked north to south (pine forest, burnt forest, desert, snow, wasteland), joined by one road and one mountain pass between each strip. Radiation spreads behind you between blood moons, the dead it touches get back up, and every blood moon you need to be somewhere high and safe.
+- **Scarier Screamers**, in every world: the game's own Screamers walk bent double with long hair hanging over their faces, until the head snaps up, the eyes light and they spit an atomic bolt at you. They still spawn, hunt and call hordes the way they always did.
 
 **Watch it played:** [Godzilla: The Run Playthrough](https://www.youtube.com/playlist?list=PLemUCRsiRwSw) on YouTube. **Jet Jaguar in action:** [his schematic, deployment and a zombie fight](https://www.youtube.com/watch?v=XYKNpOcrlVE), and [Jet Jaguar and Godzilla vs King Ghidorah](https://www.youtube.com/watch?v=EXrqbuznt34).
 
@@ -78,7 +79,7 @@ The host (or the dedicated server) runs Godzilla and the run; everyone else sees
 - Godzilla Anywhere: each warning picks one of you at random, and he comes for the town nearest them. Everyone gets the warning.
 - The `kaiju` console commands are for admins. Those about your own game (`scales`, `parts`, `perf`, `gcell skins`...) run on your own game.
 - Dedicated server: set the kaiju with `kaiju ghidorah ...` and `kaiju anywhere ...` (Godzilla attacks towns) in the server console or telnet, or with `KaijuMod/anywhere.xml` for new saves (`ghidorah="bloodmoon"`, the default, `"every"` or `"off"`; `default="off"`, the default, is Godzilla attacking towns). The Run needs the server's world set to Godzilla.
-- Known gap: you won't see a G-cell zombie's spit aimed at another player.
+- Known gap: you won't see a G-cell zombie's or a Screamer's spit aimed at another player.
 
 ## Console commands
 
@@ -92,12 +93,12 @@ Everyday:
 - `kaiju parts`: the army gear you've found and still need.
 - `kaiju scales`: the G-scales you're wearing and how much of his radiation they turn aside.
 - `kaiju perf`: what the mod costs per frame, by subsystem; `kaiju perf off <name>` to switch a part off and compare.
-- `kaiju zbreath off` / `kaiju zblast off`: turn off the irradiated zombies' ranged spit or their death blasts if you'd rather not have them.
+- `kaiju zbreath off` / `kaiju zblast off`: turn off the irradiated zombies' (and the Screamers') ranged spit or the death blasts if you'd rather not have them.
 - `kaiju gcell skins off`: plain zombie skins for zombies that spawn from now on.
 - `kaiju hatches`: if you updated mid-game, turns the vault hatches of an army post you're standing in to open against the wall.
 - `kaiju style classic`: an alternative look for his attacks.
 
-Testing and cheats (spoilers): `kaiju notes`, `kaiju mecha`, `kaiju attack`, `kaiju anywhere now`, `kaiju ghidorah now`, `kaiju ghidorah bolt`, `kaiju ghidorah lift`, `kaiju ghidorah roar`, `kaiju fight`, `kaiju summon`, `kaiju give`, `kaiju gcell`, `kaiju test`, `kaiju breath`, `kaiju roar`, `kaiju radiation off`, `kaiju run reset`. See `kaiju help` for what they do.
+Testing and cheats (spoilers): `kaiju notes`, `kaiju mecha`, `kaiju attack`, `kaiju anywhere now`, `kaiju ghidorah now`, `kaiju ghidorah bolt`, `kaiju ghidorah lift`, `kaiju ghidorah roar`, `kaiju fight`, `kaiju summon`, `kaiju give`, `kaiju gcell`, `kaiju screamer`, `kaiju test`, `kaiju breath`, `kaiju roar`, `kaiju radiation off`, `kaiju run reset`. See `kaiju help` for what they do.
 
 ## Known limits
 
