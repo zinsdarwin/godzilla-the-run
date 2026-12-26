@@ -1,6 +1,10 @@
 # Godzilla: The Run (7 Days to Die mod)
 
-*A free, unofficial, non-commercial fan mod. Godzilla is a trademark of Toho Co., Ltd.; this mod is not affiliated with or endorsed by Toho.*
+**A fan's love letter to Toho's King of the Monsters.**
+
+*A free, unofficial, non-commercial fan mod. Godzilla, King Ghidorah, Mechagodzilla and Jet Jaguar are trademarks of Toho Co., Ltd.; this mod is not affiliated with or endorsed by Toho.*
+
+I've loved Godzilla since I was a kid in the 70s, and the ruined towns and long nights of 7 Days to Die felt like the perfect world to spread his horror. For more than seventy years he has walked out of the sea and reminded us how small we are. This mod tries to bring that feeling into 7 Days to Die: the **wonder** of seeing him rise over the treeline for the first time, fifty metres tall, his dorsal plates lighting up blue, and the **horror** of knowing the town you looted yesterday won't be there tomorrow. He isn't a boss to farm or a zombie with more health. He's a force of nature, the way the films always showed him, and all you can do is get out of his way and watch.
 
 Godzilla has come ashore. You can't fight him. You run.
 
@@ -108,6 +112,19 @@ Testing and cheats (spoilers): `kaiju notes`, `kaiju mecha`, `kaiju attack`, `ka
 - He is very big and the effects are heavy; on slower PCs `kaiju perf` shows what to switch off.
 - Saves made on one version of the world should be finished on that version: a world update only reaches areas you haven't explored yet.
 
+## Meet them on screen
+
+Every monster in this mod comes from Toho's films, and every one of them is better on the big screen than in a zombie game. If the mod gives you even a little of that feeling, go to the source:
+
+- **Godzilla** (1954): where it all began. Ishirō Honda and Eiji Tsuburaya's original is still the most haunting monster film ever made, and the reason a town he walks through stays poisoned here.
+- **Ghidorah, the Three-Headed Monster** (1964): King Ghidorah's first attack, lightning from three mouths.
+- **Godzilla vs. Megalon** (1973): Jet Jaguar's debut, and the robot who grew to fight beside Godzilla.
+- **Godzilla vs. Mechagodzilla** (1974): Godzilla meets his machine double.
+- **Shin Godzilla** (2016): the disaster told from the government rooms, as frightening as he's ever been.
+- **Godzilla Minus One** (2023) and **Godzilla Minus Zero** (2026): Takashi Yamazaki's films. Minus One won the Academy Award for Best Visual Effects, and this mod's Godzilla is a fan-made model of its design.
+
+Toho's official Godzilla site has the whole filmography: [godzilla.com](https://godzilla.com/filmography). Watch the films, buy the official merchandise, and support the people who made him.
+
 ## Credits and licence
 
 Inspired by Glock9's Ramblin Man (https://www.youtube.com/playlist?list=PLc594J9-WhOzu-wr3p_PN9qW_5mVovAzo) and Guns, Nerds, and Steel's The Road (https://www.youtube.com/playlist?list=PLWh-qD3Q6cxk) series.
@@ -119,4 +136,6 @@ Jet Jaguar model: "Jet Jaguar" by The Yakult man on Sketchfab, CC BY 4.0, https:
 
 Godzilla model: "Godzilla minus one Rigged" by The Yakult man, CC BY 4.0, https://sketchfab.com/3d-models/godzilla-minus-one-rigged-a033cff17082479a921d84aa6e5e9d9c (animated and converted for the game; the Research Notes icon is a render of its head).
 
-See CREDITS.txt. This is a free, unofficial, non-commercial fan mod. Godzilla and King Ghidorah are trademarks of Toho Co., Ltd.; this mod is not affiliated with or endorsed by Toho. The mod's code is MIT licensed (LICENSE).
+Made by a fan, for fans, with nothing but respect for Toho and for everyone who has brought Godzilla to life since 1954.
+
+See CREDITS.txt. This is a free, unofficial, non-commercial fan mod. Godzilla, King Ghidorah, Mechagodzilla and Jet Jaguar are trademarks of Toho Co., Ltd.; this mod is not affiliated with or endorsed by Toho. The mod's code is MIT licensed (LICENSE).
